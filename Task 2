@@ -1,0 +1,11 @@
+https://www.kaggle.com/datasets/mirichoi0218/insurance?utm_source=chatgpt.com
+
+Level 1: Understand your data
+Calculate mean, median, mode and standard deviation of age, bmi and charges.
+Plot histograms for all three numerical columns.
+Identify which columns appear normally distributed.
+Plot KDE curves for BMI and charges.
+Calculate skewness and kurtosis.
+Identify whether charges are positively or negatively skewed.
+Create boxplots and identify outliers.
+Compare mean and median. Why are they different?
