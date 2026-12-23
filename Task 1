@@ -1,0 +1,46 @@
+1. Student Marks Analysis marks = [78, 85, 90, 0, 88] Tasks: • Convert the list into a NumPy array. • Calculate the average marks, maximum and minimum marks. • Treat 0 as a missing/invalid mark for this exercise and replace it with the average of the non-zero marks. 
+
+2. Missing Temperature Values temperature = np.array([30, 32, np.nan, 35, np.nan, 33]) Tasks: • Identify missing values in the array. • Calculate the average temperature without considering missing values. • Replace missing values with the calculated average.
+
+3. Student Performance Management 
+Name, Age, Marks 
+Arun, 21, 85 
+Bala, 22, 90 
+Charan, 20, 75 
+David, 21, 95 
+
+Tasks: • Create a DataFrame from the data. • Display the first two records, column names and data types. • Calculate average marks and filter students scoring above 80.
+
+4. Sales Data Analysis 
+Product, Quantity, Price 
+Laptop, 2, 40000 
+Mouse, 5, 500 
+Keyboard, 3, 1000 
+Monitor, 2, 8000 
+
+Tasks: • Create a DataFrame and add a Total_Amount column (Quantity × Price). • Calculate total sales. • Identify the product generating the highest sales amount. 
+
+5. Duplicate Customer Records 
+Customer_ID, Name, City 
+101, Arun, Salem 
+102, Bala, Chennai 
+101, Arun, Salem 
+103, Charan, Trichy 
+
+Tasks: • Create a DataFrame and identify duplicate records. • Remove duplicates and display unique customer records. • Find the total number of unique customers.
+
+6. Hospital Patient Health Monitoring temperature = np.array([98.6, 99.1, np.nan, 101.2, 98.9, np.nan, 100.5, 99.5]) 
+
+Tasks: • Identify missing temperature readings. 
+• Calculate the median while ignoring missing values. 
+• Replace missing values with the median. 
+• Identify readings above 100°F and calculate standard deviation. 
+Interview follow-up: Why might median be preferred over mean when a dataset contains extreme values?
+
+7. Student Examination Performance marks = np.array([[85, 90, 78], [70, 65, 80], [95, 92, 88], [60, 75, 70], [88, 85, 91]]) 
+
+Tasks: • Calculate each student's total marks. 
+• Calculate subject-wise average marks. 
+• Identify the student with the highest total and the subject with the highest average. 
+• Find students who scored above 80 in all three subjects. 
+Interview follow-up: What is the difference between axis=0 and axis=1?
